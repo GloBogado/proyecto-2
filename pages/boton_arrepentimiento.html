@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TiendaCrochet</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+      <a href="#" class="logo">
+        <img src="../img/logocroche.png" alt="logo de la compañia">
+       
+      </a>
+      <nav>
+        <a href="../index.html">Inicio</a>
+        <a href="../pages/productos.html">Productos</a> 
+         <a href="../pages/cursos.html">Cursos</a>
+        <a href="../pages/contacto.html">Contacto</a>
+      </nav>
+
+
+    </header>
+          
+     <h1>Devolucion de compra</h1>
+     <div class="form-container">
+        <h2>Devolucion</h2>
+        <form action="/procesar-compra" method="POST">
+            <!-- Datos del Cliente -->
+            <label for="nombre">Nombre Completo:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Juan Pérez" required>
+
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="juan@correo.com" required>
+
+            <!-- Selección de Producto -->
+            <label for="producto">Producto:</label>
+            <select id="producto" name="producto">
+                <option value="prod1">Producto 1 - $10</option>
+                <option value="prod2">Producto 2 - $20</option>
+            </select>
+
+            <!-- Pago -->
+            <label for="tarjeta">Número de Tarjeta:</label>
+            <input type="text" id="tarjeta" name="tarjeta" placeholder="0000-0000-0000-0000" required>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+   
+
+    <footer>
+       <!--enlace para ig-->
+       <div class="contenedor"> 
+        <div class="footer-section">
+          <h2>Contacto</h2>
+          <ul>
+            <li><a href="https://outlook.live.com/mail/0/" target="_blank" class="email">gloria.bog@hotmail.com</a></li>
+            <li><a href="https://web.whatsapp.com/" target="_blank" class="numerocelular">(+54)1154688944</a></li>
+          </ul>
+          </div>
+          <div class="footer-section">
+            <h2>Red social</h2>
+            <div class="social-icons">
+            <a href="https://www.instagram.com/tiendadelcrochett/" target="_blank">
+            <img src="../img/instagram.png"  alt="instagram" class="instagram" width="20px"></a>
+         </div>
+       </div>
+      </div>
+
+       <div class="footer-copyringht">
+       <spam>
+        Defensa de las y los consumidores.Para reclamos.
+       </spam>
+       <a href="https://autogestion.produccion.gob.ar/consumidores" target="_blank" class="defensadelconsumidor">Ingresa aca</a>
+       <span class>/</span>
+         <a href="../pages/boton_arrepentimiento.html" class="botondearrepentimiento">Boton de arrepetimiento</a>
+       </div>
+
+      <div class="copyright">
+         <p> Copyright TiendaCrochet - 2026. Todos los derechos reservados. </p>
+      </div>
+     
+    </footer> 
+</body>
+</html> 
